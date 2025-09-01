@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5FCB4065-99CD-4661-9332-5DE5295598D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BigEcommerce.Api", "src\BigEcommerce.Api\BigEcommerce.Api.csproj", "{52C897AD-9321-4EE7-BFC3-22CA786312FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BigEcommerce.Application", "src\BigEcommerce.Application\BigEcommerce.Application.csproj", "{6E0977E3-F58F-4EB9-BEE6-41856C37F1D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BigEcommerce.Domain", "src\BigEcommerce.Domain\BigEcommerce.Domain.csproj", "{970005CB-F44A-4BEA-A1A5-90B739E9AFA3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BigEcommerce.Infrastructure", "src\BigEcommerce.Infrastructure\BigEcommerce.Infrastructure.csproj", "{00886B50-64E9-4CFA-8BE6-32C776174001}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{10ED8548-D8A2-4D75-8098-4157FBE92571}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BigEcommerce.Tests", "tests\BigEcommerce.Tests\BigEcommerce.Tests.csproj", "{52DC7328-277F-4492-9D0F-1BB0EADFC200}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52C897AD-9321-4EE7-BFC3-22CA786312FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52C897AD-9321-4EE7-BFC3-22CA786312FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52C897AD-9321-4EE7-BFC3-22CA786312FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52C897AD-9321-4EE7-BFC3-22CA786312FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E0977E3-F58F-4EB9-BEE6-41856C37F1D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E0977E3-F58F-4EB9-BEE6-41856C37F1D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E0977E3-F58F-4EB9-BEE6-41856C37F1D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E0977E3-F58F-4EB9-BEE6-41856C37F1D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{970005CB-F44A-4BEA-A1A5-90B739E9AFA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{970005CB-F44A-4BEA-A1A5-90B739E9AFA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{970005CB-F44A-4BEA-A1A5-90B739E9AFA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{970005CB-F44A-4BEA-A1A5-90B739E9AFA3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{00886B50-64E9-4CFA-8BE6-32C776174001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00886B50-64E9-4CFA-8BE6-32C776174001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00886B50-64E9-4CFA-8BE6-32C776174001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00886B50-64E9-4CFA-8BE6-32C776174001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52DC7328-277F-4492-9D0F-1BB0EADFC200}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52DC7328-277F-4492-9D0F-1BB0EADFC200}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52DC7328-277F-4492-9D0F-1BB0EADFC200}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52DC7328-277F-4492-9D0F-1BB0EADFC200}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{52C897AD-9321-4EE7-BFC3-22CA786312FE} = {5FCB4065-99CD-4661-9332-5DE5295598D5}
+		{6E0977E3-F58F-4EB9-BEE6-41856C37F1D0} = {5FCB4065-99CD-4661-9332-5DE5295598D5}
+		{970005CB-F44A-4BEA-A1A5-90B739E9AFA3} = {5FCB4065-99CD-4661-9332-5DE5295598D5}
+		{00886B50-64E9-4CFA-8BE6-32C776174001} = {5FCB4065-99CD-4661-9332-5DE5295598D5}
+		{52DC7328-277F-4492-9D0F-1BB0EADFC200} = {10ED8548-D8A2-4D75-8098-4157FBE92571}
+	EndGlobalSection
+EndGlobal

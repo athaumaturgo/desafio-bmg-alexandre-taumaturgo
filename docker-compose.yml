@@ -1,0 +1,14 @@
+services:
+  bigecommerce-api:
+    build:
+      context: .
+      dockerfile: src/BigEcommerce.Api/Dockerfile
+    container_name: bigecommerce-api
+    ports:
+      - "5050:5000"
+    environment:
+      ASPNETCORE_URLS: "http://+:5000"
+      DOTNET_RUNNING_IN_CONTAINER: "true"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+      DOTNET_SYSTEM_GLOBALIZATION_INVARIANT: "false"
+      Jwt__Key: "p3KJ6u2Ww7NYV1Jx6kKQa9bKqWc4Qm2rP7u4v8s1t2r5y8a9b0c3d6f9g2h5j8"
